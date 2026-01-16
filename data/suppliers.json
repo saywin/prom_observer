@@ -1,0 +1,623 @@
+{
+  "phantom": {
+    "url": "https://sonechko233.com.ua/products_feed.xml?hash_tag=220ed1761695cce1df21b74fc555efcd&sales_notes=&product_ids=&label_ids=&exclude_fields=&html_description=0&yandex_cpa=&process_presence_sure=&languages=uk%2Cru&extra_fields=&group_ids=",
+    "tracked_products": {
+      "2539399483": {
+        "vendor_code": "CFJ-KM-9205",
+        "name": "Фен для волосся KEMEY 6в1 CFJ-KM-9205",
+        "price": "1320",
+        "available": true
+      },
+      "2733843910": {
+        "name": "Потужний фен Crownberg CB-2318 з концентратором 3000 Вт",
+        "price": "1035",
+        "available": true
+      },
+      "2432898179": {
+        "vendor_code": "A8863-145",
+        "name": "Радіокерована машинка з дистанційним керуванням та зі світлодіодним підсвічуванням 12 км/год A8863-145 Синя",
+        "price": "920",
+        "available": true
+      },
+      "2432892610": {
+        "vendor_code": "9017E",
+        "name": "Радіокерована трюкова машинка на пульті управління з світлодіодним підсвічуванням та ефектом пари Stund 9017E",
+        "price": "740",
+        "available": true
+      },
+      "2474133333": {
+        "vendor_code": "XF601A",
+        "name": "Машинка на радіокеруванні з музикою, підсвічуванням та парогенератором XF601A",
+        "price": "1100",
+        "available": true
+      },
+      "2681760221": {
+        "vendor_code": "Hot Air Styler 1000W",
+        "name": "Складаний фен-стайлер для укладання волосся з 6 різними насадками Hot Air Styler 1000W",
+        "price": "1130",
+        "available": true
+      },
+      "2253790953": {
+        "vendor_code": "RB-613",
+        "name": "Кофеварка капельная Rainberg RB-613 (0,3 л, 500 Вт) с двумя керамическими чашками",
+        "price": "535",
+        "available": true
+      },
+      "2476398320": {
+        "vendor_code": "R131",
+        "name": "Кавоварка крапельного типу на 1.5 літра 1000Вт RAF R131",
+        "price": "815",
+        "available": true
+      },
+      "2687288234": {
+        "vendor_code": "RB-8111",
+        "name": "Кавоварка ріжкова Espresso Rainberg RB-8111 з капучинатором 3,5 бара 2200W Чорна",
+        "price": "2000",
+        "available": false
+      },
+      "2801735494": {
+        "vendor_code": "KL-166",
+        "name": "Клавіатура JEDEL KL-166 МЕХАНІЧНА бездротова RGB 68 keys",
+        "price": "1230",
+        "available": true
+      },
+      "2801661410": {
+        "vendor_code": "KL-114",
+        "name": "Клавіатура провідна механічна JEDEL KL-114 з RGB-підсвічуванням Чорний 59687",
+        "price": "999",
+        "available": true
+      },
+      "2801522980": {
+        "vendor_code": "WKL-102",
+        "name": "Клавіатура JEDEL WKL-102 МЕХАНІЧНА Tri-mode Type-C 88 keys",
+        "price": "1140",
+        "available": true
+      },
+      "2801479087": {
+        "vendor_code": "XS-1030",
+        "name": "Клавіатура XSTRIKE XS-1030 МЕХАНІЧНА RGB USB 100 keys",
+        "price": "995",
+        "available": true
+      },
+      "2379164554": {
+        "vendor_code": "ZP-6861",
+        "name": "Кавоварка Еспресо Zepline ZP-6861 2500Вт з функцією спінювання молока",
+        "price": "2870",
+        "available": true
+      },
+      "2253794189": {
+        "name": "Кавомашина напівавтоматична Crownberg CB 1566 Espresso Coffee Maker 1000 Вт з капучинатором",
+        "price": "3325",
+        "available": true
+      },
+      "2681804554": {
+        "name": "Кавомашина експресо, 1200Вт, CB 1569 / Еспресо-машина",
+        "price": "1885",
+        "available": true
+      },
+      "2253798437": {
+        "name": "Активний Сабвуфер в Автомобіль Бочка ZPX Audio ZX-10Sub 1000w+Bluetooth Колонка в Машину",
+        "price": "1755",
+        "available": true
+      },
+      "2253798436": {
+        "name": "Автомобільний сабвуфер ZPX 8\" Cm 800 W з підсилювачем і Bluetooth Колонка в авто",
+        "price": "1375",
+        "available": true
+      },
+      "2253798435": {
+        "name": "Активний сабвуфер для автомобіля 600 Вт Car Subwoofer Speaker ZPX ZX-6SUB",
+        "price": "1150",
+        "available": true
+      },
+      "2622443646": {
+        "vendor_code": "308A",
+        "name": "Швейна машинка (308A)",
+        "price": "610",
+        "available": true
+      },
+      "2253790887": {
+        "vendor_code": "505A",
+        "name": "Швейная машинка Michley Sewing Machine YASM-505A Pro 12 в 1",
+        "price": "790",
+        "available": true
+      },
+      "2253798548": {
+        "vendor_code": "609A",
+        "name": "Швейна машинка YASM 609A 12 в 1",
+        "price": "1355",
+        "available": true
+      },
+      "2622440949": {
+        "name": "Швейна машинка (YASM-825)",
+        "price": "1900",
+        "available": false
+      },
+      "2253918432": {
+        "vendor_code": "666-817",
+        "name": "Трюкова машинка на радіокеруванні 666-817",
+        "price": "715",
+        "available": true
+      },
+      "2253918466": {
+        "vendor_code": "Racing STUNT",
+        "name": "Машинка перевертень на радіокеруванні Racing STUNT (пульт + пульт на руку) (666-809BA)",
+        "price": "1475",
+        "available": true
+      },
+      "2253918467": {
+        "vendor_code": "LY-82",
+        "name": "Машинка-танк на радіокеруванні, що стріляє водяними кулями (тривосний) (з парою) TK-007 (Пульт) (LY-82)",
+        "price": "650",
+        "available": true
+      },
+      "2714006873": {
+        "name": "Мультиварка-Скороварка Йогуртниця на 29 програм 7літрів Zepline ZP- 125 3000Вт",
+        "price": "2330",
+        "available": true
+      },
+      "2332166942": {
+        "vendor_code": "ZP-121",
+        "name": "Мультиварка - Скороварка на 17 програм Zepline ZP-121 на 7 л з потужністю 3000 Вт",
+        "price": "1730",
+        "available": true
+      },
+      "2253798878": {
+        "name": "Мультиварка ZepLine ZP-060 1800 Вт 12 програм",
+        "price": "1310",
+        "available": true
+      },
+      "2541795809": {
+        "name": "Мультиварка 5,0л 900 Вт BITEK BT-76783",
+        "price": "1660",
+        "available": true
+      },
+      "2253793856": {
+        "name": "Мультиварка Rainberg RB-6209 Металік 1000 Вт з 45 програмами на 6 літрів (RB-6209)",
+        "price": "1560",
+        "available": true
+      },
+      "2603283613": {
+        "name": "Багатофункціональна мультиварка Crownberg СВ-5528 5L 30 програм",
+        "price": "1299",
+        "available": true
+      },
+      "2253799002": {
+        "name": "Професійна Праска Мультиварка для дому PRO Crownberg CB-5527",
+        "price": "1460",
+        "available": true
+      },
+      "2590567812": {
+        "name": "Аерофритюрниця Air Fryer 4200Вт 8л BITEK BT-9501",
+        "price": "2225",
+        "available": true
+      },
+      "2703083211": {
+        "name": "Аерофритюрниця Rainberg RB-2287 12.5 л 4200 Вт",
+        "price": "2730",
+        "available": true
+      },
+      "2660857509": {
+        "name": "Фритюрниця 12 л з двома тінами 4200Вт Zepline ZP-216 зі знімним кошиком",
+        "price": "3110",
+        "available": true
+      },
+      "2253799740": {
+        "name": "Аерофритюрниця 8L Rainberg RB-2269 чорна 4200w",
+        "price": "1685",
+        "available": true
+      },
+      "2253799741": {
+        "name": "Аерофритюрниця сенсорна 8L Rainberg RB-2268 чорна 4200w",
+        "price": "3000",
+        "available": false
+      },
+      "2794392542": {
+        "name": "Пилосос без мішка контейнерний Rainberg RB-655 3500W для сухого прибирання",
+        "price": "1985",
+        "available": true
+      },
+      "2539372065": {
+        "name": "Гриль контактний 2800Вт BBQ BITEK BT-2681",
+        "price": "1530",
+        "available": true
+      },
+      "2379126337": {
+        "vendor_code": "ZP-809",
+        "name": "Багатофункціональний прес-гриль 2в1 Zepline ZP-809 3500W",
+        "price": "2400",
+        "available": true
+      },
+      "2766999165": {
+        "name": "Гриль зі знімними пластинами 3500Вт Zepline ZP-820",
+        "price": "1810",
+        "available": true
+      },
+      "2253790105": {
+        "name": "Пылесос Rainberg RB-658 5200 Вт, контейнерный пылесос Rainberg 5Л",
+        "price": "3020",
+        "available": true
+      },
+      "2500439648": {
+        "vendor_code": "ZP-6805",
+        "name": "Пилосос контейнерний 4л Zepline ZP-6805 (Фіолетовий)",
+        "price": "3130",
+        "available": true
+      },
+      "2681801917": {
+        "vendor_code": "CB-0116",
+        "name": "Контейнерний пилосос з турбощіткою 3700W CB-0116",
+        "price": "1850",
+        "available": true
+      },
+      "2743191096": {
+        "name": "Гриль електричний Crownberg CB 1043",
+        "price": "1310",
+        "available": true
+      },
+      "2743137294": {
+        "name": "Гриль контактний Crownberg CB-1042",
+        "price": "1980",
+        "available": true
+      },
+      "2253798876": {
+        "name": "Електрогриль контактний притискний зі знімними пластинами 3500W Zepline ZP-086",
+        "price": "1905",
+        "available": true
+      },
+      "2253789996": {
+        "vendor_code": "4828",
+        "name": "Фен-щетка, стайлер c насадками Gemei GM-4828 с вращающейся насадкой",
+        "price": "605",
+        "available": true
+      },
+      "2253798947": {
+        "name": "Стайлер Для волосся 5 в 1 + Коробка Чохол HAIR BRUSH ДАЙСОН",
+        "price": "495",
+        "available": true
+      },
+      "2253799747": {
+        "name": "Професійний фен-стайлер 5 в 1 з турборежимом і іонізацією MA-2000",
+        "price": "1500",
+        "available": false
+      },
+      "2562900762": {
+        "name": "Занурювальний блендер 6в1 з підставкою 1200Вт RB-2293 R",
+        "price": "990",
+        "available": true
+      },
+      "2562900204": {
+        "name": "Занурювальний блендер 6в1 з підставкою 1200Вт RB-2293 B",
+        "price": "890",
+        "available": true
+      },
+      "2288189947": {
+        "vendor_code": "BITEK BT-299",
+        "name": "Блендер ручний 6 в 1 1500Вт BITEK BT-299",
+        "price": "1800",
+        "available": false
+      },
+      "2332170947": {
+        "name": "Багатофункціональний блендер Zepline 7в1 1500Вт  ZP-797 Чорний",
+        "price": "1305",
+        "available": true
+      },
+      "2332167334": {
+        "name": "Багатофункціональний блендер Zepline 7в1 1500Вт  ZP-798 Червоний",
+        "price": "1350",
+        "available": true
+      },
+      "2253798380": {
+        "name": "Ручний блендер 5 в 1 HB ZP-073 1500 Вт Білий",
+        "price": "1040",
+        "available": true
+      },
+      "2253798381": {
+        "name": "Ручний блендер 5 в 1 HB ZP-073 1500 Вт Чорний",
+        "price": "1040",
+        "available": true
+      },
+      "2732843796": {
+        "name": "М’ясорубка Rainberg RB-675 3800W із соковижималкою",
+        "price": "1715",
+        "available": true
+      },
+      "2253797950": {
+        "name": "Електрична м'ясорубка 4в1 Rainberg RB-676 із соковичавницею 3800W",
+        "price": "1810",
+        "available": true
+      },
+      "2718606451": {
+        "name": "Електрична м'ясорубка Rainberg RB-677 2600W з насадкою для ковбас",
+        "price": "1305",
+        "available": true
+      },
+      "2718576481": {
+        "name": "М'ясорубка електрична шнекова Rainberg RB-678 3000W",
+        "price": "1350",
+        "available": true
+      },
+      "2253797949": {
+        "name": "Електрична м'ясорубка Rainberg RB-679 З насадкою соковичавницею",
+        "price": "1555",
+        "available": true
+      }
+    }
+  },
+  "opt-drop": {
+    "url": "https://opt-drop.com/storage/xml/opt-drop-0.xml",
+    "tracked_products": {
+      "105171": {
+        "name": "Обігрівач кварцевий інфрачервоний Hook 1000W HK-406",
+        "price": "435",
+        "available": false
+      },
+      "105170": {
+        "name": "Інфрачервоний обігрівач кварцовий Erzen NH 1600 вт",
+        "price": "500.25",
+        "available": true
+      },
+      "105169": {
+        "name": "Інфрачервоний обігрівач BAYERSAN 1800W UFO",
+        "price": "543.75",
+        "available": false
+      },
+      "105019": {
+        "name": "Тепловентилятор обігрівач із зволожувачем Portable Fan Heater HQN218-28QD",
+        "price": "1848.75",
+        "available": true
+      },
+      "105018": {
+        "name": "Тепловентилятор обігрівач Portable Fan Heater HQ30",
+        "price": "1174.5",
+        "available": true
+      },
+      "105017": {
+        "name": "Тепловентилятор обігрівач Portable Fan Heater HQ30-300BS",
+        "price": "1587.75",
+        "available": true
+      },
+      "104970": {
+        "name": "Набір інструментів/Ящик трисекційний з інструментом, 168 предметів",
+        "price": "2544.75",
+        "available": true
+      },
+      "14926": {
+        "name": "Набір інструментів з тріскачкою 216 предметів у кейсі",
+        "price": "2392.5",
+        "available": true
+      },
+      "20300": {
+        "name": "Великий Набір інструментів у валізі Rainberg 399 предметів, інструменти, набір інструментів",
+        "price": "2991.5",
+        "available": true
+      },
+      "103040": {
+        "name": "Кавоварка з капучинатором Top Kitchen Tk00225",
+        "price": "1413.75",
+        "available": true
+      },
+      "15110": {
+        "name": "Кавоварка Rainberg RB-8111",
+        "price": "1244.1",
+        "available": true
+      },
+      "104677": {
+        "name": "Кавоварка Domotec MS-136 1,6л 850W",
+        "price": "2718.75",
+        "available": true
+      },
+      "104676": {
+        "name": "Кавоварка 1,6л 850Вт Domotec MS 113 Чорна",
+        "price": "2153.25",
+        "available": true
+      },
+      "103293": {
+        "name": "Турецька кавоварка Sokany SK-04010 700 Вт з антипригарним покриттям та захистом від перегріву",
+        "price": "3023.25",
+        "available": true
+      },
+      "103263": {
+        "name": "Кавоварка для приготування турецької кави Sokany SK-04011",
+        "price": "3001.5",
+        "available": true
+      },
+      "102082": {
+        "name": "Притискний контактний електричний гриль Crownberg CB 1042",
+        "price": "1783.5",
+        "available": true
+      },
+      "103285": {
+        "name": "Контактний Гриль-вафельниця 2в1 Zepline ZP-809 3500W",
+        "price": "2196.75",
+        "available": false
+      },
+      "103936": {
+        "name": "Мультиварка універсальна на 42 програми Crownberg CB 5527 із нержавіючої сталі з чашею на 5л.",
+        "price": "1348.5",
+        "available": false
+      },
+      "103935": {
+        "name": "Багатофункціональна мультиварка, Crownberg СВ-5528 5L 30 програм",
+        "price": "1239.75",
+        "available": true
+      },
+      "103557": {
+        "name": "Фен для волосся KEMEY 6в1 CFJ-KM-9205",
+        "price": "1218",
+        "available": true
+      },
+      "13857": {
+        "name": "Стайлер Hot Air Styler 5в1 для укладання волос, 1000 Вт, 5 насадок, з кейсом",
+        "price": "500.25",
+        "available": true
+      },
+      "20896": {
+        "name": "Фен гребінець, що обертається, з насадками Gemei GM-4828 повітряний стайлер для укладання волосся",
+        "price": "576.38",
+        "available": true
+      },
+      "104427": {
+        "name": "Багатофункціональний стайлер для волосся Hot Air Styler 6в1",
+        "price": "1044",
+        "available": true
+      },
+      "13346": {
+        "name": "Активний сабвуфер до автомобіля 800Вт Car Speaker Subwoofer ZPX ZX 8 SUB",
+        "price": "1244.1",
+        "available": true
+      },
+      "13338": {
+        "name": "Активний сабвуфер в автомобіль 600Вт Car Subwoofer Speaker ZPX ZX-6SUB",
+        "price": "1004.85",
+        "available": true
+      },
+      "104794": {
+        "name": "Аерогриль Rainberg RB 2268 4200W аерофрітюрниця безмасляна для приготування без олії з регулюванням температури 8 л",
+        "price": "1631.25",
+        "available": false
+      }
+    }
+  },
+  "aveopt": {
+    "url": "https://aveon.net.ua/products_feed.xml?hash_tag=7b71fadcc4a12f03cf26a304da032fba&sales_notes=&product_ids=&label_ids=&exclude_fields=&html_description=0&yandex_cpa=&process_presence_sure=&languages=uk%2Cru&extra_fields=keywords&group_ids=",
+    "tracked_products": {
+      "1694880633": {
+        "name": "Мультиварка Rainberg Rb-6207 З Фритюрницею, 12 Програм",
+        "price": "1308",
+        "available": true
+      },
+      "2111914423": {
+        "name": "Rainberg RB-2268.Мощева фритюрниця без олії 8 л. Сенсорна аерофритюрниця Аерогриль мультипіч для дому 4200",
+        "price": "1967",
+        "available": false
+      },
+      "1664146002": {
+        "name": "Електром'ясорубка із соковичавницею Rainberg RB-674 3000W",
+        "price": "1791",
+        "available": true
+      },
+      "1947553961": {
+        "name": "М'ясорубка Rainberg RB-675 3800W із соковичавницею",
+        "price": "1744",
+        "available": true
+      },
+      "1861874420": {
+        "name": "Електрична м'ясорубка 4в1 Rainberg RB-676 із соковичавницею, 3800W",
+        "price": "1947",
+        "available": false
+      },
+      "1574228015": {
+        "name": "М'ясорубка Rainberg RB-679 3000W Black 2в1 Електрична Електросоковичавниця Електро м'ясорубка",
+        "price": "1579",
+        "available": true
+      },
+      "1416815898": {
+        "name": "М'ясорубка Rainberg RB-678 3000W + Насадка Для Колбас",
+        "price": "1373",
+        "available": true
+      },
+      "1664143357": {
+        "name": "Електрична м'ясорубка Rainberg RB-677 2600W",
+        "price": "1375",
+        "available": false
+      },
+      "1885791256": {
+        "name": "Заглибний блендер 5в1 Zepline ZP-073 1500ВТ Чорний",
+        "price": "1037",
+        "available": true
+      },
+      "1885794547": {
+        "name": "Потужний заглибний блендер подрібнювач 5в1 Zepline ZP-073 1500ВТ Білий",
+        "price": "1071",
+        "available": true
+      },
+      "1998946864": {
+        "name": "Електрогриль контактний складаний притискний Zepline ZP-086 3500 Вт",
+        "price": "1865",
+        "available": true
+      },
+      "2766672572": {
+        "name": "Електрогриль Zepline ZP-820: Потужність 3500 Вт і знімні пластини",
+        "price": "1796",
+        "available": true
+      },
+      "2775579357": {
+        "name": "Кухонна аерофритюрниця Zepline ZP-216 на 8,8 л, 4200 Вт, мультипіч з великою чашею, фритюрниця без олії",
+        "price": "3021",
+        "available": true
+      },
+      "2113668139": {
+        "name": "Безоливна електрична Аерогриль Rainberg RB-2269 на 8 л 4200 W",
+        "price": "1755",
+        "available": true
+      },
+      "2729700094": {
+        "name": "Фритюрниця Rainberg RB-2318 об’ємом 8,5 літрів Чорний",
+        "price": "1713",
+        "available": true
+      },
+      "2729708904": {
+        "name": "Аерогриль для кухні Rainberg RB-2318 3800 Вт безоливна фритюрниця 8.5 л Червоний",
+        "price": "1713",
+        "available": true
+      },
+      "2729720818": {
+        "name": "Мультипіч побутовий Rainberg RB-2318 3800 Вт Білий аерофритюрниця з антипригарним кошиком 8.5 л",
+        "price": "1713",
+        "available": true
+      },
+      "1732536892": {
+        "name": "Мультиварка Zep-Line ZP-060 12 програм",
+        "price": "1287",
+        "available": true
+      },
+      "2709152263": {
+        "name": "Містка мультипіч Zepline ZP-125 аерофритюр з чашею 7 л регулюванням температури 29 програм",
+        "price": "2320",
+        "available": true
+      },
+      "1665510424": {
+        "name": "Мультиварка Rainberg RB-6209 Металік + йогуртниця 1000 Вт з 45 програмами на 6 літрів (RB-6209)",
+        "price": "1587",
+        "available": true
+      },
+      "2351480587": {
+        "name": "Мультиварка — скороварка Zepline ZP-121 3000W 17 програм об'єм 7 л",
+        "price": "1809",
+        "available": true
+      },
+      "1855747214": {
+        "name": "Активний Сабвуфер в Автомобіль Бочка ZPX Audio ZX-10Sub 1000w+Bluetooth Колонка в Машину",
+        "price": "1751",
+        "available": true
+      },
+      "1850201440": {
+        "name": "Стайлер для волосся 5 в 1 + коробка чохол HAIR BRUSH",
+        "price": "487",
+        "available": true
+      },
+      "2760369396": {
+        "name": "Потужний кухонний блендер 3 в 1 RAF R.296 Червоний Ручний блендер-міксріб подрібнювач на 1000 Вт",
+        "price": "1013",
+        "available": true
+      },
+      "2342105238": {
+        "name": "Багатофункціональний стаціонарний блендер Sokany 800 Вт з об'ємом чаші 1.5 л SK-186",
+        "price": "1082",
+        "available": true
+      },
+      "2831224919": {
+        "name": "Аерофритюрниця Sokany SK 10052 1700W Аерогриль безоливна мультипіч для приготування без олії 7 л із сенсорним керуванням",
+        "price": "1954",
+        "available": false
+      },
+      "2871133908": {
+        "vendor_code": "KPG316",
+        "name": "Зовнішній акумулятор King Power KPG-316 30000 mAh 22.5W з дисплеєм чорний",
+        "price": "1148",
+        "available": true
+      }
+    }
+  }
+}
